@@ -10,7 +10,7 @@
  * (review.bajamusicservices.com) reuses it and does not ask again.
  */
 (function () {
-  var GA_ID = ""; // <-- paste G-XXXXXXXXXX here
+  var GA_ID = "G-58496GF0E9";
 
   if (!GA_ID) return;
 
